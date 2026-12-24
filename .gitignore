@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+runs/
+.arduino/
+.ruff_cache/
+*.pyc
